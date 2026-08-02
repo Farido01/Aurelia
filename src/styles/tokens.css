@@ -1,0 +1,81 @@
+:root {
+  --color-bg: #f0ebe2;
+  --color-surface: #faf7f2;
+  --color-surface-muted: #ede7db;
+  --color-surface-dark: #0c0b09;
+  --color-primary: #0f0f0d;
+  --color-primary-strong: #000000;
+  --color-text: #1a1714;
+  --color-text-muted: #6b6560;
+  --color-text-dark: #f0ebe2;
+  --color-border: #ddd5c4;
+  --color-border-subtle: rgba(156, 122, 70, 0.15);
+  /* Single brass accent — consistent everywhere */
+  --color-accent: #9c7a46;
+  --color-accent-light: #b89260;
+  --color-accent-muted: rgba(156, 122, 70, 0.25);
+  --color-focus: #9c7a46;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --shadow-card: 0 12px 36px rgba(0, 0, 0, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02);
+  --shadow-card-hover: 0 28px 60px rgba(0, 0, 0, 0.09), 0 6px 16px rgba(0, 0, 0, 0.04);
+  --shadow-hero: 0 32px 80px rgba(0, 0, 0, 0.12);
+  --shadow-float: 0 16px 40px rgba(0, 0, 0, 0.10);
+  --shadow-soft-warm: 0 20px 60px rgba(0, 0, 0, 0.05);
+  --transition-base: 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme='dark'] {
+  --color-bg: #0c0b09;
+  --color-surface: #151310;
+  --color-surface-muted: #1e1b17;
+  --color-surface-dark: #060504;
+  --color-primary: #f0ebe2;
+  --color-primary-strong: #ffffff;
+  --color-text: #f0ebe2;
+  --color-text-muted: #a09990;
+  --color-text-dark: #f0ebe2;
+  --color-border: #2a251e;
+  --color-border-subtle: rgba(156, 122, 70, 0.25);
+  --shadow-card: 0 12px 36px rgba(0, 0, 0, 0.45);
+}
+
+.surface-card {
+  border-radius: 0;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.surface-muted {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-surface-muted);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.font-luxury {
+  font-family: var(--font-serif), Georgia, 'Times New Roman', serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.animate-fade-up {
+  animation: fade-up 500ms var(--transition-base) both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,172 @@
+Attached Element Context from Integrated Browser
+
+Element: div.mx-auto.flex.items-center.justify-between.gap-3.border.border-white/70.bg-white/60.px-4.shadow-[0_10px_36px_rgba(117,76,38,0.08)].backdrop-blur-xl.transition-all.duration-250.ease-out.h-[74px].max-w-[1480px].rounded-full.border-white/70.bg-white/70.shadow-[0_16px_44px_rgba(117,76,38,0.12)].sm:h-[78px]
+
+URL: http://localhost:3000/
+
+HTML Path: header.fixed.inset-x-0.top-0.z-50.px-3.transition-all.duration-250.ease-out.sm:px-4.lg:px-6.pt-4 > div.mx-auto.flex.items-center.justify-between.gap-3.border.border-white/70.bg-white/60.px-4.shadow-[0_10px_36px_rgba(117,76,38,0.08)].backdrop-blur-xl.transition-all.duration-250.ease-out.h-[74px].max-w-[1480px].rounded-full.border-white/70.bg-white/70.shadow-[0_16px_44px_rgba(117,76,38,0.12)].sm:h-[78px]
+
+Outer HTML:
+```html
+<div class="mx-auto flex items-center justify-between gap-3 border border-white/70 bg-white/60 px-4 shadow-[0_10px_36px_rgba(117,76,38,0.08)] backdrop-blur-xl transition-all duration-250 ease-out h-[74px] max-w-[1480px] rounded-full border-white/70 bg-white/70 shadow-[0_16px_44px_rgba(117,76,38,0.12)] sm:h-[78px]"><div class="flex items-center gap-6 sm:gap-10 lg:gap-12"><a href="/" class="text-lg font-semibold uppercase tracking-[0.35em] text-[#181818]">AURELIA</a><nav aria-label="Главная навигация" class="hidden items-center gap-8 text-[0.72rem] font-semibold uppercase tracking-[0.28em] text-stone-700 md:flex"><a href="#new-arrivals" class="group relative px-1 py-1 text-stone-700 transition-all duration-200 ease-out hover:text-stone-950"><span class="transition-all duration-200 ease-out">NEW</span><span class="absolute bottom-0 left-0 h-px w-full origin-left bg-stone-600 transition-transform duration-200 ease-out scale-x-100"></span></a><a href="#catalog" class="group relative px-1 py-1 text-stone-700 transition-all duration-200 ease-out hover:text-stone-950"><span class="transition-all duration-200 ease-out">WOMEN</span><span class="absolute bottom-0 left-0 h-px w-full origin-left bg-stone-600 transition-transform duration-200 ease-out scale-x-0 group-hover:scale-x-100"></span></a><a href="#catalog" class="group relative px-1 py-1 text-stone-700 transition-all duration-200 ease-out hover:text-stone-950"><span class="transition-all duration-200 ease-out">MEN</span><span class="absolute bottom-0 left-0 h-px w-full origin-left bg-stone-600 transition-transform duration-200 ease-out scale-x-0 group-hover:scale-x-100"></span></a><a href="#catalog" class="group relative px-1 py-1 text-stone-700 transition-all duration-200 ease-out hover:text-stone-950"><span class="transition-all duration-200 ease-out">SHOES</span><span class="absolute bottom-0 left-0 h-px w-full origin-left bg-stone-600 transition-transform duration-200 ease-out scale-x-0 group-hover:scale-x-100"></span></a><a href="#lookbook" class="group relative px-1 py-1 text-stone-700 transition-all duration-200 ease-out hover:text-stone-950"><span class="transition-all duration-200 ease-out">LOOKBOOK</span><span class="absolute bottom-0 left-0 h-px w-full origin-left bg-stone-600 transition-transform duration-200 ease-out scale-x-0 group-hover:scale-x-100"></span></a><a href="#new-arrivals" class="group relative px-1 py-1 text-stone-700 transition-all duration-200 ease-out hover:text-stone-950"><span class="transition-all duration-200 ease-out">SALE</span><span class="absolute bottom-0 left-0 h-px w-full origin-left bg-stone-600 transition-transform duration-200 ease-out scale-x-0 group-hover:scale-x-100"></span></a></nav></div><div class="flex items-center gap-2 text-lg text-stone-700 sm:gap-3"><button aria-label="Открыть поиск" aria-expanded="false" class="group inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/70 bg-white/80 text-base transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-[#D4A373] hover:bg-white hover:text-[#181818] hover:shadow-[0_8px_24px_rgba(117,76,38,0.10)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-focus)] focus-visible:ring-offset-4 sm:h-11 sm:w-11" type="button"><svg aria-hidden="true" class="h-5 w-5 transition-all duration-200 ease-out transition-transform duration-200 ease-out group-hover:scale-[1.05] group-hover:opacity-90" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg></button><button aria-label="Открыть избранное" class="group inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/70 bg-white/80 text-base transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-[#D4A373] hover:bg-white hover:text-[#181818] hover:shadow-[0_8px_24px_rgba(117,76,38,0.10)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-focus)] focus-visible:ring-offset-4 sm:h-11 sm:w-11" type="button"><svg aria-hidden="true" class="h-5 w-5 transition-all duration-200 ease-out transition-transform duration-200 ease-out group-hover:scale-[1.05] group-hover:opacity-90" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20.3 5.7a5 5 0 0 0-7.1 0L12 6.9l-1.2-1.2a5 5 0 1 0-7.1 7.1L12 21l8.3-8.2a5 5 0 0 0 0-7.1Z"></path></svg></button><button aria-label="Открыть корзину" aria-expanded="false" class="group inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/70 bg-white/80 text-base transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-[#D4A373] hover:bg-white hover:text-[#181818] hover:shadow-[0_8px_24px_rgba(117,76,38,0.10)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-focus)] focus-visible:ring-offset-4 sm:h-11 sm:w-11" type="button"><svg aria-hidden="true" class="h-5 w-5 transition-all duration-200 ease-out transition-transform duration-200 ease-out group-hover:scale-[1.05] group-hover:opacity-90" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M5 6h16l-2 9H7L5 3H2"></path><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle></svg></button><button aria-label="Открыть профиль" aria-expanded="false" class="group inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/70 bg-white/80 text-base transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-[#D4A373] hover:bg-white hover:text-[#181818] hover:shadow-[0_8px_24px_rgba(117,76,38,0.10)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-focus)] focus-visible:ring-offset-4 sm:h-11 sm:w-11" type="button"><svg aria-hidden="true" class="h-5 w-5 transition-all duration-200 ease-out transition-transform duration-200 ease-out group-hover:scale-[1.05] group-hover:opacity-90" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg></button></div></div>
+```
+
+Dimensions:
+- top: 16px
+- left: 24px
+- width: 1083px
+- height: 78px
+
+CSS:
+```css
+*, ::before, ::after { box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */ }
+*, ::before, ::after { --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ; }
+* { box-sizing: border-box; }
+.mx-auto { margin-left: auto;
+  margin-right: auto; }
+.flex { display: flex; }
+.h-\[74px\] { height: 74px; }
+.max-w-\[1480px\] { max-width: 1480px; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-3 { gap: 0.75rem; }
+.rounded-full { border-radius: 9999px; }
+.border { border-width: 1px; }
+.border-white\/70 { border-color: rgb(255 255 255 / 0.7); }
+.bg-white\/60 { background-color: rgb(255 255 255 / 0.6); }
+.bg-white\/70 { background-color: rgb(255 255 255 / 0.7); }
+.px-4 { padding-left: 1rem;
+  padding-right: 1rem; }
+.shadow-\[0_10px_36px_rgba\(117\2c 76\2c 38\2c 0\.08\)\] { --tw-shadow: 0 10px 36px rgba(117,76,38,0.08);
+  --tw-shadow-colored: 0 10px 36px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow); }
+.shadow-\[0_16px_44px_rgba\(117\2c 76\2c 38\2c 0\.12\)\] { --tw-shadow: 0 16px 44px rgba(117,76,38,0.12);
+  --tw-shadow-colored: 0 16px 44px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow); }
+.backdrop-blur-xl { --tw-backdrop-blur: blur(24px);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia); }
+.transition-all { transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms; }
+.ease-out { transition-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+.sm\:h-\[78px\] { height: 78px; }
+
+/* Pseudo-elements */
+::before, ::after { --tw-content: ''; }
+::selection { background: rgba(212, 163, 115, 0.34);
+  color: var(--color-primary-strong); }
+
+/* Inherited */
+.text-\[\#181818\] { color: rgb(24 24 24 / var(--tw-text-opacity)) }
+body { color: var(--color-text); font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; cursor: none }
+html, :host { line-height: 1.5; tab-size: 4 }
+
+/* Resolved values */
+border-radius: 9999px;
+border: 0.888889px solid rgba(255, 255, 255, 0.7);
+align-items: center;
+backdrop-filter: blur(24px);
+background-attachment: scroll;
+background-clip: border-box;
+background-color: rgba(255, 255, 255, 0.7);
+background-image: none;
+background-origin: padding-box;
+background-position-x: 0%;
+background-position-y: 0%;
+background-repeat: repeat;
+background-size: auto;
+box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(117, 76, 38, 0.12) 0px 16px 44px 0px;
+box-sizing: border-box;
+color: rgb(24, 24, 24);
+column-gap: 12px;
+cursor: none;
+display: flex;
+font-family: __Inter_fcbcbf, __Inter_Fallback_fcbcbf, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+font-feature-settings: normal;
+height: 78px;
+justify-content: space-between;
+line-height: 24px;
+margin-left: 0px;
+margin-right: 0px;
+max-width: 1480px;
+padding-left: 16px;
+padding-right: 16px;
+row-gap: 12px;
+tab-size: 4;
+transition-duration: 0.15s;
+transition-property: all;
+transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+unicode-bidi: isolate /*UA*/;
+width: 1083.11px;
+
+/* CSS variables */
+--tw-ring-offset-shadow: 0 0 #0000;
+--tw-backdrop-sepia: ;
+--tw-ring-shadow: 0 0 #0000;
+--tw-backdrop-saturate: ;
+--tw-backdrop-invert: ;
+--tw-text-opacity: 1;
+--color-primary-strong: #0d0d0d;
+--tw-backdrop-grayscale: ;
+--tw-backdrop-contrast: ;
+--tw-backdrop-brightness: ;
+--font-sans: '__Inter_fcbcbf', '__Inter_Fallback_fcbcbf';
+--color-text: #171717;
+--tw-backdrop-blur: blur(24px);
+--tw-shadow: 0 16px 44px rgba(117,76,38,0.12);
+--tw-backdrop-hue-rotate: ;
+--tw-backdrop-opacity: ;
+```

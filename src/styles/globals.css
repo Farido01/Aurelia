@@ -1,0 +1,353 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+  cursor: none;
+}
+
+
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: rgba(212, 163, 115, 0.34);
+  color: var(--color-primary-strong);
+}
+
+/* ── Luxury rendering ── */
+img {
+  image-rendering: high-quality;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-feature-settings: 'kern' 1, 'liga' 1, 'onum' 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Refined section separator */
+.section-rule {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(156, 122, 70, 0.3) 30%, rgba(156, 122, 70, 0.3) 70%, transparent);
+}
+
+/* ── AURELIA SIGNATURE BRAND DNA ── */
+
+/* 1. Signature Hairline Photo Inset Frame */
+.aurelia-image-frame {
+  position: relative;
+}
+
+.aurelia-image-frame::after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(156, 122, 70, 0.22);
+  pointer-events: none;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 10;
+}
+
+.group:hover .aurelia-image-frame::after {
+  border-color: rgba(156, 122, 70, 0.55);
+  inset: 16px;
+}
+
+/* Dark variant for dark sections */
+.aurelia-image-frame-dark::after {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.group:hover .aurelia-image-frame-dark::after {
+  border-color: rgba(156, 122, 70, 0.65);
+  inset: 16px;
+}
+
+/* 2. Signature Brass Thread Divider */
+.aurelia-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 1.75rem 0;
+}
+
+.aurelia-divider-line {
+  height: 1px;
+  width: 48px;
+  background: linear-gradient(90deg, #9c7a46 0%, rgba(156, 122, 70, 0.2) 100%);
+}
+
+.aurelia-divider-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #9c7a46;
+  box-shadow: 0 0 8px rgba(156, 122, 70, 0.6);
+}
+
+/* 3. Signature Card Hover Glow */
+.aurelia-card-shadow {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.aurelia-card-shadow:hover {
+  box-shadow: 0 20px 50px -12px rgba(156, 122, 70, 0.12), 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+
+.header-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  width: 100%;
+  pointer-events: none;
+  padding: 0;
+}
+
+.header-inner {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  /* Transition every property we change */
+  transition:
+    padding 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    margin 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    margin-top 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    margin-left 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    margin-right 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    max-width 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    border-radius 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    backdrop-filter 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Default: fully transparent, full width */
+.header-inner--top {
+  padding: 26px 64px;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid transparent;
+  box-shadow: none;
+}
+
+/* Scrolled: frosted glass pill — compressed horizontally */
+.header-inner--scrolled {
+  margin-top: 12px;
+  margin-left: 80px;
+  margin-right: 80px;
+  max-width: calc(100% - 160px);
+  padding: 12px 40px;
+  border-radius: 100px;
+  background: rgba(240, 234, 220, 0.30);
+  backdrop-filter: blur(48px) saturate(2) brightness(1.1);
+  -webkit-backdrop-filter: blur(48px) saturate(2) brightness(1.1);
+  border: 1px solid rgba(255, 252, 242, 0.50);
+  box-shadow:
+    0 6px 40px rgba(0, 0, 0, 0.06),
+    0 1px 3px rgba(0, 0, 0, 0.03),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.70),
+    inset 0 -1px 0 rgba(163, 130, 88, 0.10);
+}
+
+/* ── Mobile Responsive Header Adaptations ── */
+@media (max-width: 1024px) {
+  .header-inner--top {
+    padding: 16px 20px;
+  }
+
+  .header-inner--scrolled {
+    margin-top: 8px;
+    margin-left: 12px;
+    margin-right: 12px;
+    max-width: calc(100% - 24px);
+    padding: 10px 18px;
+    border-radius: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ── DARK THEME LUXURY OVERRIDES (Saint Laurent / Tom Ford Style) ── */
+
+[data-theme='dark'] body {
+  background-color: #0c0b09;
+  color: #f0ebe2;
+}
+
+[data-theme='dark'] section {
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* 1. Hero Adaptation in Dark Mode */
+[data-theme='dark'] section.bg-\[\#e8e1d4\] {
+  background-color: #12100d !important;
+}
+
+[data-theme='dark'] section.bg-\[\#e8e1d4\] > div:first-child::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(108deg, rgba(12, 11, 9, 0.85) 0%, rgba(12, 11, 9, 0.55) 50%, rgba(12, 11, 9, 0.25) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* 2. All Light Section Backgrounds -> Rich Obsidian */
+[data-theme='dark'] section.bg-\[\#f0ebe2\],
+[data-theme='dark'] section.bg-\[\#fdfcf8\],
+[data-theme='dark'] section.bg-\[\#fcfbf7\] {
+  background-color: #0c0b09 !important;
+}
+
+/* 3. Surface & Card Backgrounds */
+[data-theme='dark'] .bg-\[\#faf7f2\],
+[data-theme='dark'] .bg-[#fdfcf8],
+[data-theme='dark'] .bg-white {
+  background-color: #161411 !important;
+  color: #f0ebe2 !important;
+}
+
+/* 4. Text Colors */
+[data-theme='dark'] .text-stone-950,
+[data-theme='dark'] .text-stone-900,
+[data-theme='dark'] .text-[#3d3a35],
+[data-theme='dark'] .text-stone-800 {
+  color: #f0ebe2 !important;
+}
+
+[data-theme='dark'] .text-stone-600,
+[data-theme='dark'] .text-stone-500,
+[data-theme='dark'] .text-stone-700 {
+  color: #a49d94 !important;
+}
+
+/* 5. Borders & Hairlines */
+[data-theme='dark'] .border-\[\#ddd5c4\],
+[data-theme='dark'] .border-\[\#e8e4dc\]\/80,
+[data-theme='dark'] .border-stone-200\/80,
+[data-theme='dark'] .border-stone-200,
+[data-theme='dark'] .border-stone-100 {
+  border-color: rgba(156, 122, 70, 0.22) !important;
+}
+
+/* 6. Product Photo Vignetting in Dark Mode */
+[data-theme='dark'] .aurelia-image-frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.15);
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* 7. Header Navigation & Frosted Pill in Dark Mode */
+[data-theme='dark'] .header-inner--top nav a,
+[data-theme='dark'] .header-inner--top .flex > a,
+[data-theme='dark'] .header-inner--top button {
+  color: #f0ebe2 !important;
+}
+
+[data-theme='dark'] .header-inner--scrolled {
+  background: rgba(20, 18, 14, 0.75) !important;
+  border-color: rgba(156, 122, 70, 0.35) !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8) !important;
+}
+
+[data-theme='dark'] .header-inner--scrolled nav a,
+[data-theme='dark'] .header-inner--scrolled button,
+[data-theme='dark'] .header-inner--scrolled .font-serif {
+  color: #f0ebe2 !important;
+}
+
+/* 8. Brands Section Divider & Text in Dark Mode */
+[data-theme='dark'] .bg-\[\#fcfbf7\] .bg-stone-300 {
+  background-color: rgba(156, 122, 70, 0.3) !important;
+}
+
+/* 9. Seamless Dark Gaps between Sections */
+[data-theme='dark'] main,
+[data-theme='dark'] div.relative.min-h-dvh {
+  background-color: #0c0b09 !important;
+}
+
+/* 10. Newsletter Card Fine Hairline Frame in Dark Mode */
+[data-theme='dark'] section .bg-\[\#0c0b09\] {
+  border-color: rgba(156, 122, 70, 0.35) !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7) !important;
+}
+
+
