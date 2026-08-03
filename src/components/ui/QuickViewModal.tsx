@@ -33,7 +33,7 @@ export function QuickViewModal({ product, onClose, onAddToCart }: QuickViewModal
   };
 
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 lg:p-8">
+    <div className="fixed inset-0 z-[100] flex items-center justify-center p-2 sm:p-6 lg:p-8">
       {/* Backdrop */}
       <div
         className="fixed inset-0 bg-black/60 backdrop-blur-sm transition-opacity"
@@ -42,19 +42,19 @@ export function QuickViewModal({ product, onClose, onAddToCart }: QuickViewModal
       />
 
       {/* Modal Container */}
-      <div className="relative z-10 w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white shadow-2xl transition-all border border-[#e8e4dc]">
+      <div className="relative z-10 w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-xl sm:rounded-2xl bg-white shadow-2xl transition-all border border-[#e8e4dc]">
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute right-4 top-4 z-20 flex h-10 w-10 items-center justify-center rounded-full border border-stone-200 bg-white/80 text-stone-700 backdrop-blur transition hover:bg-stone-900 hover:text-white"
+          className="absolute right-3 top-3 sm:right-4 sm:top-4 z-20 flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full border border-stone-200 bg-white/80 text-stone-700 backdrop-blur transition hover:bg-stone-900 hover:text-white"
           aria-label="Закрыть"
         >
-          <CloseIcon className="h-5 w-5" />
+          <CloseIcon className="h-4 w-4 sm:h-5 sm:w-5" />
         </button>
 
         <div className="grid grid-cols-1 md:grid-cols-2">
           {/* Product Image */}
-          <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#f7f5f0] md:min-h-[520px]">
+          <div className="relative aspect-[4/5] sm:aspect-[3/4] w-full overflow-hidden bg-[#f7f5f0] md:min-h-[520px]">
             <Image
               src={product.image}
               alt={product.title}
@@ -64,34 +64,34 @@ export function QuickViewModal({ product, onClose, onAddToCart }: QuickViewModal
               priority
             />
             {product.badge && (
-              <span className="absolute left-4 top-4 rounded-full border border-white/80 bg-white/90 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.25em] text-stone-900 shadow-sm backdrop-blur">
+              <span className="absolute left-3 top-3 sm:left-4 sm:top-4 rounded-full border border-white/80 bg-white/90 px-2.5 py-0.5 sm:px-3 sm:py-1 text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.2em] sm:tracking-[0.25em] text-stone-900 shadow-sm backdrop-blur">
                 {product.badge}
               </span>
             )}
           </div>
 
           {/* Product Info */}
-          <div className="flex flex-col justify-between p-6 sm:p-8">
+          <div className="flex flex-col justify-between p-4 sm:p-8">
             <div>
-              <div className="flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-[#c5a880]">
+              <div className="flex items-center gap-2 text-[10px] sm:text-xs uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[#c5a880]">
                 <span>{product.category || 'Коллекция'}</span>
                 <span>•</span>
                 <div className="flex items-center gap-1">
-                  <StarIcon className="h-3.5 w-3.5" />
+                  <StarIcon className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
                   <span className="font-semibold text-stone-900">{product.rating || 4.9}</span>
                   <span className="text-stone-500">({product.reviewsCount || 28})</span>
                 </div>
               </div>
 
-              <h2 className="mt-3 font-serif text-3xl font-semibold leading-tight text-stone-950">
+              <h2 className="mt-2 sm:mt-3 font-serif text-xl sm:text-3xl font-semibold leading-tight text-stone-950">
                 {product.title}
               </h2>
 
-              <p className="mt-2 text-2xl font-medium tracking-tight text-stone-900">
+              <p className="mt-1 sm:mt-2 text-lg sm:text-2xl font-medium tracking-tight text-stone-900">
                 {product.price}
               </p>
 
-              <p className="mt-4 text-sm leading-relaxed text-stone-600">
+              <p className="mt-2 sm:mt-4 text-xs sm:text-sm leading-relaxed text-stone-600">
                 {product.description}
               </p>
 
