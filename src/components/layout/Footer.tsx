@@ -6,19 +6,19 @@ interface FooterProps {
 
 export function Footer({ sections }: FooterProps) {
   return (
-    <footer className="relative overflow-hidden border-t border-stone-800/60 bg-[#0c0b09] px-3 pt-10 pb-8 text-stone-400 sm:px-10 lg:px-16">
+    <footer className="relative overflow-hidden border-t border-stone-800/60 bg-[#0c0b09] px-6 pt-16 pb-12 text-stone-400 sm:px-10 lg:px-16">
 
-      {/* Main Grid Content (2 columns on mobile) */}
-      <div className="relative z-10 mx-auto grid w-full max-w-[1600px] grid-cols-2 gap-6 lg:grid-cols-5">
+      {/* Main Grid Content */}
+      <div className="relative z-10 mx-auto grid w-full max-w-[1600px] gap-10 sm:gap-12 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
         {/* Brand Column */}
-        <div className="col-span-2 lg:col-span-2">
-          <a href="/" className="text-xl sm:text-2xl font-serif font-bold uppercase tracking-[0.3em] sm:tracking-[0.4em] text-white">
+        <div className="sm:col-span-2 lg:col-span-2">
+          <a href="/" className="text-2xl font-serif font-bold uppercase tracking-[0.4em] text-white">
             AURELIA
           </a>
-          <p className="mt-3 sm:mt-5 max-w-sm text-[11px] sm:text-xs leading-relaxed text-stone-500">
+          <p className="mt-5 max-w-sm text-xs leading-relaxed text-stone-500">
             Премиальный концептуальный дом моды. Выверенные силуэты, натуральные ткани и эстетика вне времени.
           </p>
-          <div className="mt-4 sm:mt-7 flex items-center gap-3 sm:gap-4 text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.2em] sm:tracking-[0.28em] text-[#9c7a46]">
+          <div className="mt-7 flex items-center gap-4 text-[10px] font-semibold uppercase tracking-[0.28em] text-[#9c7a46]">
             <span>Москва</span>
             <span className="text-stone-700">·</span>
             <span>Париж</span>
@@ -27,14 +27,14 @@ export function Footer({ sections }: FooterProps) {
           </div>
         </div>
 
-        {/* Footer Links (2 columns grid items) */}
+        {/* Footer Links */}
         {sections.map((section) => (
-          <div key={section.title} className="col-span-1">
-            <h3 className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.2em] sm:tracking-[0.28em] text-white/70">{section.title}</h3>
-            <ul className="mt-3 sm:mt-5 space-y-2 sm:space-y-3 text-[11px] sm:text-xs">
+          <div key={section.title}>
+            <h3 className="text-[10px] font-semibold uppercase tracking-[0.28em] text-white/70">{section.title}</h3>
+            <ul className="mt-5 space-y-3 text-xs">
               {section.links.map((link) => (
                 <li key={link}>
-                  <a href="#" className="transition duration-200 hover:text-[#9c7a46]">
+                  <a href="#" className="transition duration-200 hover:text-white hover:text-[#9c7a46]">
                     {link}
                   </a>
                 </li>

@@ -35,7 +35,7 @@ export function Header({
   isCartOpen = false,
   setIsCartOpen,
 }: HeaderProps) {
-  const [activePanel, setActivePanel] = useState<'search' | 'profile' | null>(null);
+  const [activePanel, setActivePanel] = useState<'search' | 'profile' | 'menu' | null>(null);
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
@@ -73,22 +73,39 @@ export function Header({
 
   return (
     <>
-      {/* Dynamic Header: Transparent at Top → Frosted Glass Pill on Scroll */}
+      {/* Dynamic Header: Transparent at Top → Ultra-Sleek Frosted Glass Pill on Scroll */}
       <header className="header-bar">
         <div
           className={`header-inner ${isScrolled ? 'header-inner--scrolled' : 'header-inner--top'}`}
         >
 
-          {/* Logo */}
-          <div className="flex items-center gap-4 sm:gap-14 lg:gap-20">
+          {/* Left: Mobile Menu Toggle & Logo */}
+          <div className="flex items-center gap-3 sm:gap-14 lg:gap-20">
+            {/* Mobile Hamburger Toggle */}
+            <button
+              aria-label="Меню"
+              className="flex h-8 w-8 items-center justify-center lg:hidden text-stone-900 dark:text-white"
+              onClick={() => setActivePanel((curr) => (curr === 'menu' ? null : 'menu'))}
+              type="button"
+            >
+              {activePanel === 'menu' ? (
+                <CloseIcon className="h-5 w-5" />
+              ) : (
+                <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M4 8h16M4 16h16" />
+                </svg>
+              )}
+            </button>
+
+            {/* Logo */}
             <Link
               href="/"
-              className="text-base sm:text-2xl font-serif font-bold uppercase tracking-[0.25em] sm:tracking-[0.38em] text-stone-950 transition-opacity duration-200 hover:opacity-70"
+              className="text-lg sm:text-2xl font-serif font-bold uppercase tracking-[0.32em] sm:tracking-[0.38em] text-stone-950 dark:text-white transition-opacity duration-200 hover:opacity-70"
             >
               AURELIA
             </Link>
 
-            {/* Navigation Links - Desktop */}
+            {/* Desktop Navigation Links */}
             <nav aria-label="Главная навигация" className="hidden items-center gap-8 lg:flex">
               {navLinks.map((link) => {
                 const isNew = link === 'НОВИНКИ';
@@ -109,15 +126,15 @@ export function Header({
             </nav>
           </div>
 
-          {/* Icon Actions Bar */}
-          <div className="flex items-center gap-0.5 sm:gap-2 text-stone-800">
+          {/* Right Icon Actions Bar */}
+          <div className="flex items-center gap-1 sm:gap-2 text-stone-800 dark:text-stone-200">
             {/* Theme Toggle */}
             <ThemeToggle />
 
             {/* Search */}
             <button
               aria-label="Поиск"
-              className="flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full transition-all duration-200 hover:bg-stone-950/6 hover:text-stone-950"
+              className="flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full transition-all duration-200 hover:bg-stone-950/6 hover:text-stone-950 dark:hover:bg-white/10 dark:hover:text-white"
               onClick={() => setActivePanel((curr) => (curr === 'search' ? null : 'search'))}
               type="button"
             >
@@ -128,49 +145,56 @@ export function Header({
             <a
               href="#new-arrivals"
               aria-label="Избранное"
-              className="flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full transition-all duration-200 hover:bg-stone-950/6 hover:text-stone-950"
+              className="hidden sm:flex h-10 w-10 items-center justify-center rounded-full transition-all duration-200 hover:bg-stone-950/6 hover:text-stone-950 dark:hover:bg-white/10 dark:hover:text-white"
             >
-              <HeartIcon className="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
+              <HeartIcon className="h-[18px] w-[18px]" />
             </a>
 
             {/* Profile */}
             <button
               aria-label="Профиль"
-              className="flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full transition-all duration-200 hover:bg-stone-950/6 hover:text-stone-950"
+              className="hidden sm:flex h-10 w-10 items-center justify-center rounded-full transition-all duration-200 hover:bg-stone-950/6 hover:text-stone-950 dark:hover:bg-white/10 dark:hover:text-white"
               onClick={() => setActivePanel((curr) => (curr === 'profile' ? null : 'profile'))}
               type="button"
             >
-              <UserIcon className="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
+              <UserIcon className="h-[18px] w-[18px]" />
             </button>
-
-            {/* Divider */}
-            <div className="mx-0.5 sm:mx-1 h-4 sm:h-5 w-px bg-stone-300/70" />
 
             {/* Cart Icon & Counter */}
             <button
               aria-label="Корзина"
-              className="relative flex items-center gap-1 rounded-full px-2 py-1.5 sm:px-3 sm:py-2 text-stone-800 transition-all duration-200 hover:bg-stone-950/6 hover:text-stone-950"
+              className="relative flex items-center gap-1 rounded-full px-2 py-1.5 sm:px-3 sm:py-2 text-stone-800 dark:text-stone-100 transition-all duration-200 hover:bg-stone-950/6 hover:text-stone-950 dark:hover:bg-white/10"
               onClick={() => setIsCartOpen?.(!isCartOpen)}
               type="button"
             >
-              <BagIcon className="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
-              <span className="font-mono text-[10px] sm:text-[11px] font-bold tracking-wide">({totalCartCount})</span>
+              <BagIcon className="h-4.5 w-4.5 sm:h-[18px] sm:w-[18px]" />
+              <span className="font-mono text-[11px] font-bold tracking-wide">({totalCartCount})</span>
             </button>
           </div>
         </div>
 
-        {/* Mobile Proportional Navigation Bar (Horizontal Scrollable Strip) */}
-        <div className="flex lg:hidden pointer-events-auto overflow-x-auto no-scrollbar py-2 px-3 bg-white/70 dark:bg-[#14120e]/80 backdrop-blur-md border-b border-stone-200/50 dark:border-stone-800 gap-4 text-[10px] font-semibold uppercase tracking-[0.14em]">
-          {navLinks.map((link) => (
-            <a
-              key={link}
-              href={`#${navTargets[link] ?? link.toLowerCase().replace(/\s+/g, '-')}`}
-              className="whitespace-nowrap text-stone-800 dark:text-stone-200 hover:text-[#9c7a46] transition-colors py-0.5"
-            >
-              {link}
-            </a>
-          ))}
-        </div>
+        {/* Mobile Full-screen Luxury Navigation Menu Dropdown */}
+        {activePanel === 'menu' && (
+          <div className="pointer-events-auto lg:hidden fixed inset-x-0 top-[60px] z-50 bg-[#0c0b09]/95 backdrop-blur-2xl border-b border-[#9c7a46]/30 p-6 text-white shadow-2xl animate-fade-down">
+            <nav className="flex flex-col gap-5 py-4">
+              {navLinks.map((link) => (
+                <a
+                  key={link}
+                  href={`#${navTargets[link] ?? link.toLowerCase().replace(/\s+/g, '-')}`}
+                  onClick={() => setActivePanel(null)}
+                  className="flex items-center justify-between font-serif text-2xl font-normal tracking-wide text-white border-b border-white/10 pb-3 hover:text-[#9c7a46] transition-colors"
+                >
+                  <span>{link}</span>
+                  <ArrowRightIcon className="h-4 w-4 text-[#9c7a46]" />
+                </a>
+              ))}
+            </nav>
+            <div className="mt-4 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-stone-400 font-mono uppercase tracking-widest">
+              <span>AURELIA HOUSE</span>
+              <span className="text-[#9c7a46]">PARIS · MILAN</span>
+            </div>
+          </div>
+        )}
 
         {/* Search Panel Dropdown */}
         {activePanel === 'search' && (

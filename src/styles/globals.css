@@ -222,16 +222,16 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (max-width: 1024px) {
   .header-inner--top {
-    padding: 12px 14px;
+    padding: 14px 20px;
   }
 
   .header-inner--scrolled {
-    margin-top: 6px;
-    margin-left: 8px;
-    margin-right: 8px;
-    max-width: calc(100% - 16px);
-    padding: 8px 12px;
-    border-radius: 40px;
+    margin-top: 8px;
+    margin-left: 12px;
+    margin-right: 12px;
+    max-width: calc(100% - 24px);
+    padding: 8px 16px;
+    border-radius: 100px;
   }
 }
 

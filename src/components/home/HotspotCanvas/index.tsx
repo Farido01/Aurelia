@@ -54,7 +54,7 @@ export function HotspotCanvas({ onQuickView, onAddToCart }: HotspotCanvasProps) 
   const [activeHotspot, setActiveHotspot] = useState<Hotspot | null>(sampleHotspots[0]);
 
   return (
-    <section className="relative my-12 sm:my-24 overflow-hidden bg-[#0c0b09] py-12 sm:py-28 text-white">
+    <section className="relative my-20 sm:my-24 overflow-hidden bg-[#0c0b09] py-20 sm:py-28 text-white">
       {/* Background Ambient Lighting */}
       <div
         className="pointer-events-none absolute left-1/3 top-0 h-[600px] w-[600px]"
@@ -66,16 +66,16 @@ export function HotspotCanvas({ onQuickView, onAddToCart }: HotspotCanvasProps) 
       {/* Top accent line */}
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#9c7a46]/40 to-transparent" />
 
-      <div className="mx-auto max-w-[1600px] px-3 sm:px-10 lg:px-16">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-10 lg:px-16">
         {/* Header Title with Signature Brand Badge */}
-        <div className="mb-8 sm:mb-16 flex flex-col md:flex-row md:items-end md:justify-between border-b border-white/10 pb-6 sm:pb-8">
+        <div className="mb-12 sm:mb-16 flex flex-col md:flex-row md:items-end md:justify-between border-b border-white/10 pb-8">
           <div>
-            <BrandBadge number="V" label="RUNWAY SHOWCASE" dark className="mb-2 sm:mb-4" />
-            <h2 className="font-serif text-xl sm:text-4xl font-normal leading-tight text-white">
+            <BrandBadge number="V" label="RUNWAY SHOWCASE" dark className="mb-4" />
+            <h2 className="font-serif text-2xl sm:text-4xl font-normal leading-tight text-white">
               Исследуйте образ <span className="italic text-[#9c7a46]">в деталях</span>
             </h2>
           </div>
-          <p className="mt-2 md:mt-0 max-w-md text-[11px] sm:text-sm text-stone-400">
+          <p className="mt-4 md:mt-0 max-w-md text-xs sm:text-sm text-stone-400">
             Нажмите на интерактивные светящиеся точки на модели, чтобы изучить характеристики предметов одежды.
           </p>
         </div>

@@ -42,54 +42,54 @@ export function Hero() {
       <div className="pointer-events-none absolute left-4 right-4 sm:left-8 sm:right-8 top-2 sm:top-3 bottom-4 sm:bottom-8 border border-[#9c7a46]/25 z-10 hidden sm:block" />
 
       {/* Main Content Area */}
-      <div className="relative z-10 flex-1 flex flex-col justify-center mx-auto w-full max-w-[1680px] px-4 sm:px-14 lg:px-24 xl:px-32 pt-20 sm:pt-36 lg:pt-44 pb-10 sm:pb-28 lg:pb-36">
+      <div className="relative z-10 flex-1 flex flex-col justify-center mx-auto w-full max-w-[1680px] px-5 sm:px-14 lg:px-24 xl:px-32 pt-28 sm:pt-36 lg:pt-44 pb-14 sm:pb-28 lg:pb-36">
         
         {/* Scrolled Grid: Left Content (Focused max-w-[620px]) + Right Shoppable Product Card */}
-        <div className="grid grid-cols-12 items-end gap-4 sm:gap-8 w-full">
+        <div className="grid grid-cols-12 items-end gap-6 sm:gap-8 w-full">
 
           {/* Left Column: Focused Text Column max-w-[620px] */}
           <div className="col-span-12 lg:col-span-7 xl:col-span-6 max-w-[620px]">
             <Reveal mode="hero">
 
               {/* Monogram Brand Badge */}
-              <BrandBadge number="I" label="COLLECTION 2026" className="mb-4 sm:mb-8" />
+              <BrandBadge number="I" label="COLLECTION 2026" className="mb-6 sm:mb-8" />
 
               {/* Headline */}
               <h1
-                className="font-serif font-normal leading-[1.06] tracking-tight text-stone-950"
-                style={{ fontSize: 'clamp(1.6rem, 6.5vw, 4.8rem)' }}
+                className="font-serif font-normal leading-[1.06] tracking-tight text-stone-950 dark:text-white"
+                style={{ fontSize: 'clamp(2.1rem, 7.2vw, 4.8rem)' }}
               >
                 <span className="block">Пальто Double-Face.</span>
-                <span className="block font-serif italic mt-1 sm:mt-2 text-[#9c7a46]">
+                <span className="block font-serif italic mt-1.5 sm:mt-2 text-[#9c7a46]">
                   Архитектура формы.
                 </span>
               </h1>
 
               {/* Signature Brass Emblem (Line + Dot) */}
-              <div className="my-4 sm:my-7">
-                <BrassEmblem lineWidth="w-16 sm:w-28" />
+              <div className="my-5 sm:my-7">
+                <BrassEmblem lineWidth="w-20 sm:w-28" />
               </div>
 
               {/* E-Commerce Focused Subtitle */}
-              <p className="max-w-[460px] text-xs sm:text-sm leading-[1.7] sm:leading-[1.8] text-[#3d3a35] font-normal">
+              <p className="max-w-[460px] text-xs sm:text-sm leading-[1.8] text-[#3d3a35] dark:text-stone-300 font-normal">
                 Флагманское двубортное пальто из двустороннего органического кашемира и шерсти Loro Piana. Создано вручную в ограниченном тираже 50 экземпляров.
               </p>
 
               {/* CTA Buttons */}
-              <div className="mt-5 sm:mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-6">
+              <div className="mt-7 sm:mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-6">
                 <Magnetic className="inline-flex w-full sm:w-auto">
                   <Link
                     href="#catalog"
-                    className="group inline-flex h-[46px] sm:h-[54px] w-full sm:w-auto items-center justify-center gap-3 bg-[#0f0f0d] px-6 sm:px-10 text-[10px] sm:text-[11.5px] font-medium uppercase tracking-[0.2em] sm:tracking-[0.24em] text-white transition-all duration-300 hover:bg-[#2a2724] hover:gap-4 shadow-xl"
+                    className="group inline-flex h-[52px] sm:h-[54px] w-full sm:w-auto items-center justify-center gap-3 bg-[#0f0f0d] px-8 sm:px-10 text-[11px] sm:text-[11.5px] font-medium uppercase tracking-[0.24em] text-white transition-all duration-300 hover:bg-[#2a2724] hover:gap-4 shadow-xl"
                   >
                     Смотреть модель в каталоге
-                    <ArrowRightIcon className="h-3 w-3 sm:h-3.5 sm:w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
+                    <ArrowRightIcon className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
                   </Link>
                 </Magnetic>
 
                 <Link
                   href="#new-arrivals"
-                  className="group inline-flex items-center justify-center gap-2 font-mono text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.2em] sm:tracking-[0.24em] text-stone-800 transition-all duration-200 py-1.5 sm:py-0"
+                  className="group inline-flex items-center justify-center gap-2.5 font-mono text-[10px] sm:text-[10.5px] uppercase tracking-[0.24em] text-stone-800 dark:text-stone-200 transition-all duration-200 py-2 sm:py-0"
                 >
                   <span className="border-b border-stone-600/50 pb-0.5 transition-colors group-hover:border-[#9c7a46] group-hover:text-[#9c7a46]">
                     Вся коллекция
